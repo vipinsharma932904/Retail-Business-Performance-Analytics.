@@ -1,4 +1,4 @@
-# Global Superstore – Excel Data Analysis Project
+Retail Business Performance & Sales Analytics Dashboard
 
 ## Project Overview
 
